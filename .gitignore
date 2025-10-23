@@ -1,0 +1,42 @@
+# AWS Credentials and Sensitive Files
+*.pem
+*.key
+*.crt
+*.csr
+*.srl
+ca.*
+example-*
+
+# Terraform Files
+*.tfstate
+*.tfstate.backup
+.terraform/
+*.tfvars
+
+# AWS CLI Config
+.aws/
+
+# Kubernetes Config
+kubeconfig*
+.kube/
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.zip
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Helm Charts Downloaded
+charts/
